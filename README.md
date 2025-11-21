@@ -46,7 +46,9 @@ for 5 epochs with frozen convolutional layers produced:
 Kaggle scores for this submission:
 
 - **Public AUC-ROC:** ~0.8442  
-- **Private AUC-ROC:** ~0.8059  
+- **Private AUC-ROC:** ~0.8059
+
+- <img width="1145" height="185" alt="Screenshot 2025-11-21 at 7 55 03 PM" src="https://github.com/user-attachments/assets/18cc4b2d-2e25-4b9e-873f-1f914647e6db" />
 
 These scores are consistent with the internal validation performance and show
 that the model generalizes reasonably well to Kaggle’s hidden test set.
